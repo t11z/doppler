@@ -5,13 +5,13 @@
 **See how fast you speak, live, in words per minute.**
 One HTML file. Runs in your browser. Stores nothing.
 
-[![Test and deploy](https://github.com/nullthrone/word-pace-track/actions/workflows/pages.yml/badge.svg)](https://github.com/nullthrone/word-pace-track/actions/workflows/pages.yml)
+[![Test](https://github.com/t11z/doppler/actions/workflows/ci.yml/badge.svg)](https://github.com/t11z/doppler/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-A87E2F.svg)](LICENSE)
 [![Single file](https://img.shields.io/badge/build-none%20·%20one%20HTML%20file-141317.svg)](index.html)
 [![No tracking](https://img.shields.io/badge/tracking-none-2F6B4F.svg)](#-privacy)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support%20tsprock-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/tsprock)
 
-### 👉 [Open Word Pace](https://nullthrone.github.io/word-pace-track/) · [Try the demo](https://nullthrone.github.io/word-pace-track/?demo=1)
+### 👉 [Open Word Pace](https://doppler.tsprock.dev/) · [Try the demo](https://doppler.tsprock.dev/?demo=1)
 
 <img src="docs/screenshot-light.png" alt="Word Pace showing 99 WPM in red, labelled 'Too slow', with the gauge below" width="420">
 
@@ -47,7 +47,7 @@ Word Pace gives you an outside reference while you speak: a live words-per-minut
 
 ## 🚀 Quick start
 
-1. Open **[nullthrone.github.io/word-pace-track](https://nullthrone.github.io/word-pace-track/)** in Chrome or Safari.
+1. Open **[doppler.tsprock.dev/](https://doppler.tsprock.dev/)** in Chrome or Safari.
 2. Click **Start** and allow the microphone.
 3. Speak. A value appears after about 4 s of speech.
 4. Optional: click **Pop-out** and put the mini window next to your recording app.
@@ -55,8 +55,8 @@ Word Pace gives you an outside reference while you speak: a live words-per-minut
 Running it locally:
 
 ```bash
-git clone https://github.com/nullthrone/word-pace-track.git
-cd word-pace-track
+git clone https://github.com/t11z/doppler.git
+cd doppler
 npm start   # http://localhost:8000 — the microphone works on localhost and HTTPS only
 ```
 
@@ -145,7 +145,7 @@ All settings live in the URL fragment, so a bookmark keeps them:
 | `pauses` | Count pauses (total-duration mode) | 0 | 0 / 1 |
 | `beep` | Beep after 5 s in the red | 0 | 0 / 1 |
 
-Examples: `…/word-pace-track/#ui=de&lang=en-US&sc=teaching` (German interface, practising English for learners), `…/word-pace-track/#sc=custom&min=120&max=140`
+Examples: `…/#ui=de&lang=en-US&sc=teaching` (German interface, practising English for learners), `…/#sc=custom&min=120&max=140`
 
 ## 🛠️ Development
 
@@ -159,9 +159,9 @@ npm run test:browser     # demo mode in headless Chromium (needs playwright)
 
 ## 🚢 Deployment
 
-Every push to `main` runs the tests and publishes `index.html` to **GitHub Pages** via [`.github/workflows/pages.yml`](.github/workflows/pages.yml). One-time setup: *Settings → Pages → Source: GitHub Actions*.
+Vercel serves `index.html` at **doppler.tsprock.dev** and deploys every push to `main` ([`vercel.json`](vercel.json) copies the page into `_site/`). The tests run separately in [`.github/workflows/ci.yml`](.github/workflows/ci.yml); a red run does not stop the deployment.
 
-GitHub Pages cannot set custom response headers. The Content-Security-Policy and referrer policy therefore ship as `<meta>` tags; `Permissions-Policy` has no meta equivalent and is not set.
+No custom response headers are configured. The Content-Security-Policy and referrer policy therefore ship as `<meta>` tags; `Permissions-Policy` has no meta equivalent and is not set.
 
 ## 🤝 Contributing
 
@@ -175,4 +175,4 @@ If Word Pace saved you a re-recording, you can buy me a coffee:
 
 ## 📜 License
 
-[MIT](LICENSE) © Nullthrone
+[MIT](LICENSE) © Thomas Sprock

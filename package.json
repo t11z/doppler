@@ -1,5 +1,5 @@
 {
-  "name": "word-pace-track",
+  "name": "doppler",
   "version": "1.0.0",
   "private": true,
   "description": "Live speaking pace in words per minute. One HTML file, runs in the browser, stores nothing.",

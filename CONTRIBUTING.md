@@ -14,8 +14,8 @@ The project keeps a few promises. Every change has to keep them:
 ## 🛠️ Local setup
 
 ```bash
-git clone https://github.com/nullthrone/word-pace-track.git
-cd word-pace-track
+git clone https://github.com/t11z/doppler.git
+cd doppler
 npm start            # serves http://localhost:8000 (python3 -m http.server)
 ```
 
@@ -30,7 +30,7 @@ npx playwright install chromium            # once
 npm run test:browser                       # demo mode in headless Chromium
 ```
 
-CI runs both on every pull request; `main` deploys to GitHub Pages after they pass.
+CI runs both on every pull request and push to `main`; Vercel deploys `main` independently of CI.
 
 `npm test` also replays recorded speech recognition traces of real German speech through the counting code (`tests/speech/`). If you change how words are counted or how the window works, run `npm run bench` and compare with the table in [`bench/README.md`](bench/README.md). Recording new traces needs Google Chrome and PulseAudio; the bench README explains how.
 
