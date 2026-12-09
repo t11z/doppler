@@ -6,10 +6,10 @@ Thanks for taking a look! Bug reports, measurement comparisons and small focused
 
 The project keeps a few promises. Every change has to keep them:
 
-- **One file.** The app is `index.html` with inline CSS and JavaScript. No framework, no build step, no CDN, no web fonts.
+- **One file.** The app is `index.html` with inline CSS and JavaScript. No framework, no build step, no CDN, no font downloads (the Deep Field fonts are embedded).
 - **No data leaves the page.** No analytics, no `fetch`, no storage (`localStorage`, cookies, IndexedDB). Settings live in the URL fragment only. The Content-Security-Policy meta tag enforces this; do not loosen it.
 - **Pure logic stays pure.** Counting, windowing and settings live in `<script id="wpt-core">` without DOM access, so `tests/core.test.mjs` can load that block on its own.
-- **Design system.** The look follows the Nullthrone design system: tokens as CSS custom properties, square corners, hairlines, ink on paper, no emoji in the UI.
+- **Design system.** The look is the Deep Field design system ([t11z/deepfield](https://github.com/t11z/deepfield)), tint K, compact register, no emoji in the UI. Its CSS sits unchanged in `<style id="deepfield">`, with the fonts inlined as data URIs so the page still loads nothing. Do not edit that block: run `node tools/deepfield-sync.mjs <deepfield checkout at a release tag>` to update it; `tests/deepfield.test.mjs` fails on any hand edit. The second `<style>` block holds layout only and uses Deep Field tokens, no colour values of its own.
 
 ## 🛠️ Local setup
 
