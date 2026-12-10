@@ -64,7 +64,7 @@ try {
     assert.equal(await page.isVisible('#gauge-marker'), true);
     if (shots && run.shots) {
       await page.screenshot({ path: `${shots}/running-${name}.png`, fullPage: true });
-      await page.locator('main .card').first().screenshot({ path: `${shots}/readout-${name}.png` });
+      await page.locator('main .ts-panel').first().screenshot({ path: `${shots}/readout-${name}.png` });
     }
 
     // Typing a corridor switches the scenario to custom and flows into the URL and the gauge.

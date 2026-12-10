@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "start": "python3 -m http.server 8000",
-    "test": "node --test tests/core.test.mjs tests/speech.test.mjs",
+    "test": "node --test tests/core.test.mjs tests/speech.test.mjs tests/deepfield.test.mjs",
     "test:browser": "node tests/smoke.mjs",
     "bench": "node bench/report.mjs"
   }

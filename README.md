@@ -13,7 +13,7 @@ One HTML file. Runs in your browser. Stores nothing.
 
 ### 👉 [Open Word Pace](https://doppler.tsprock.dev/) · [Try the demo](https://doppler.tsprock.dev/?demo=1)
 
-<img src="docs/screenshot-light.png" alt="Word Pace showing 99 WPM in red, labelled 'Too slow', with the gauge below" width="420">
+<img src="docs/screenshot-light.png" alt="Word Pace showing 102 WPM in red, labelled 'Too slow', with the gauge below" width="420">
 
 </div>
 
@@ -40,7 +40,7 @@ Word Pace gives you an outside reference while you speak: a live words-per-minut
 - 🧪 **Demo mode** (`?demo=1`): a synthetic 100→200 WPM ramp, no microphone needed.
 
 <div align="center">
-<img src="docs/popout-light.png" alt="Pop-out window showing 104 WPM in the corridor" width="240">
+<img src="docs/popout-light.png" alt="Pop-out window showing 164 WPM in the corridor" width="240">
 &nbsp;&nbsp;
 <img src="docs/popout-dark.png" alt="Pop-out window in dark mode" width="240">
 </div>
@@ -149,7 +149,7 @@ Examples: `…/#ui=de&lang=en-US&sc=teaching` (German interface, practising Engl
 
 ## 🛠️ Development
 
-Everything is in [`index.html`](index.html): inline CSS (Nullthrone design tokens) and two scripts. The pure counting and window logic sits in `<script id="wpt-core">` without DOM access, so the tests load it on its own.
+Everything is in [`index.html`](index.html): inline CSS (the Deep Field design system with embedded fonts, then the page layout) and two scripts. The pure counting and window logic sits in `<script id="wpt-core">` without DOM access, so the tests load it on its own.
 
 ```bash
 npm test                 # unit tests and the speech bench gate (node:test, no dependencies)
