@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎙️ Word Pace
+# 🎙️ Doppler - Word Pace Tracker
 
 **See how fast you speak, live, in words per minute.**
 One HTML file. Runs in your browser. Stores nothing.
